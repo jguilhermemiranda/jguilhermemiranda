@@ -205,7 +205,7 @@ I have a dangerous habit of turning “this would be interesting to test” into
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/jguilhermemiranda/jguilhermemiranda/main/contribution-glitch.svg?v=20261227002059"
+  src="https://raw.githubusercontent.com/jguilhermemiranda/jguilhermemiranda/main/contribution-glitch.svg?v=20261228044419"
   alt="GitHub Contribution Graph"
 />
 
